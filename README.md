@@ -55,8 +55,10 @@ Evaluate model performance using appropriate classification metrics and hyperpar
 - Visual Studio Code
 - Git and GitHub
 
+
 ## Repository Structure
 
+```text
 Nexora-Care/
 ├── Datasets/
 │   └── cleaned_data/
@@ -68,6 +70,8 @@ Nexora-Care/
 │   └── modelling.ipynb
 ├── .gitignore
 └── README.md
+```
+
 
 ## Expected Business Value
 
